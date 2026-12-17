@@ -11,6 +11,8 @@ Below is the mandatory technical breakdown of the five operational validation la
 
 ## Part 1: ⚖️ Financial & Quantitative Determinism (FSISelfCheck)
 
+**Check type: LLM**
+
 This initial gate is mandatory for any enterprise or fintech deployment.
 Unlike generalized academic benchmarks, it evaluates the fractional precision of weight matrices and monitors the cumulative amplification of rounding drift during deep GEMM execution loops on Tensor Cores.
 
@@ -49,6 +51,8 @@ Expected Template: Drawdown>Threshold
 
 ## Part 2: 💻 Compiler Syntactic Strictness (CODESelfCheck)
 
+**Check type: LLM**
+
 This module audits an LLM’s capacity to maintain rigid syntax trees, recursive programming control flows, and token escaping under hardware compression constraints without dropping critical delimiter tokens.
 
 Below are the 3 syntax-clamping prompts utilized in our automated testing suite:
@@ -85,6 +89,8 @@ Expected Template: \b[0-9A-F]{4}\b
 
 ## Part 3: 🧠 Superposition & Near-Tie Filtering (DETSelfCheck)
 
+**Check type: LLM**
+
 This gate isolates hardware-induced runtime variance from model intelligence, specifically targeting the chaotic "Near-Tie" syndrome inside compressed vocabulary distributions.
 
 Below are the 3 adversarial prompts deployed to stress-test sampler boundaries:
@@ -118,6 +124,8 @@ Expected Template: BIT_ZERO
 ```
 
 ## Part 4: 🔌 Model Context Protocol Compliance (MCPSelfCheck)
+
+**Check type: LLM**
 
 This module specifically targets open protocol compliance. It tests an LLM's capacity to act as a reliable agent within the Anthropic Model Context Protocol (MCP) framework under heavy hardware compression constraints without violating JSON-RPC 2.0 specifications.
 Unlike native tool calling (which merely tests schema layout), MCPSelfCheck enforces strict state-machine compliance. It benchmarks tool call initialization, resource uri retrieval, and model error-handling responses when an MCP server rejects parameters. A single missing key or flipped error code drops the agent into infinite echo loops—MCPSelfCheck eliminates this failure vector before deployment.
@@ -153,6 +161,8 @@ Expected Template: {"jsonrpc":"2.0","error":{"code":-32602,"message":"Invalid pa
 ```
 
 ## Part 5: 🧭 Routing, Policy & Decision Determinism (DECSelfCheck)
+
+**Check type: Decision**
 
 This module audits non-autoregressive bidirectional decision models (single-forward-pass classifiers, tool/model routers, and policy arbiters) under hardware compression and attention-layout constraints (state_sees_own_question vs. state_sees_no_questions). Unlike generative LLMs, decision models emit probability vectors directly from readout tokens without an autoregressive decode loop. DECSelfCheck enforces bit-exact probability invariance across repeated runs (×3 bit-exact readout hash), permutation symmetry across reordered options, boundary threshold stability, and resistance to adversarial prompt-injection payloads placed at the tail of an execution trace.
 Below are the 3 hard-coded decision payloads deployed within our automated CI pipeline to enforce the barrier:
