@@ -5,7 +5,7 @@ summary: "Revision C of the SelfCheck model standard, defining how syntactic, qu
 tags: [methodology, standards]
 ---
 
-The integration of Large Language Models (LLMs) into critical enterprise workflows and autonomous transaction pipelines requires a paradigm shift from heuristic, natural-language evaluations to rigorous, bit-exact software engineering.
+The integration of Large Language Models (LLMs) and Bidirectional Decision Models into critical enterprise workflows and autonomous transaction pipelines requires a paradigm shift from heuristic, natural-language evaluations to rigorous, bit-exact software engineering.
 Standard academic benchmarks fail to expose micro-level weight degradation, token-id binding decay, and intermediate matrix rounding noise introduced during model compression. Evaluating a model's validity under compressed hardware constraints requires subjecting it to absolute syntactic, mathematical, and architectural boundaries where semantic drift is treated as a critical compilation failure.
 Below is the mandatory technical breakdown of the five operational validation layers that define the absolute baseline for industrial-grade model readiness:
 
