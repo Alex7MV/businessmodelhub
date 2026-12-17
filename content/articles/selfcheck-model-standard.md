@@ -1,7 +1,7 @@
 ---
 title: "The BMH SelfCheck Model Standard REVISION C: Isolating Syntactic, Quantitative, and Decision Drift"
 date: "2026-12-17"
-summary: "Revision C of the SelfCheck model standard, defining how syntactic drift is separated from quantitative drift so that a failing check identifies which layer actually broke."
+summary: "Revision C of the SelfCheck model standard, defining how syntactic, quantitative, and decision drift are isolated so that a failing check identifies which layer actually broke."
 tags: [methodology, standards]
 ---
 
