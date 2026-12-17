@@ -1,7 +1,7 @@
 ---
-title: "The BMH SelfCheck Model Standard REVISION B: Isolating Syntactic and Quantitative Drift"
-date: "2026-10-12"
-summary: "Revision B of the SelfCheck model standard, defining how syntactic drift is separated from quantitative drift so that a failing check identifies which layer actually broke."
+title: "The BMH SelfCheck Model Standard REVISION C: Isolating Syntactic and Quantitative Drift"
+date: "2026-12-17"
+summary: "Revision C of the SelfCheck model standard, defining how syntactic drift is separated from quantitative drift so that a failing check identifies which layer actually broke."
 tags: [methodology, standards]
 ---
 
